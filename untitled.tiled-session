@@ -1,0 +1,206 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "DesignMap3.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "2.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Box 1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Box 3.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "Decor 1.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "Decor 10.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "Decor 4.tsx": {
+            "scaleInDock": 1
+        },
+        "Decor 5.tsx": {
+            "scaleInDock": 1
+        },
+        "Decor 6.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "DesignMap.tmx": {
+            "scale": 0.75,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 845.3333333333333,
+                "y": 322
+            }
+        },
+        "DesignMap.tmx#TowerDefenseMap": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "DesignMap2.tmx": {
+            "scale": 0.7847826086956522,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 639.6675900277008,
+                "y": 186.67590027700834
+            }
+        },
+        "DesignMap2.tmx#TowerDefenseMap": {
+            "scaleInDock": 1
+        },
+        "DesignMap3.tmx": {
+            "scale": 0.75,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 589.3333333333334,
+                "y": 366.66666666666663
+            }
+        },
+        "DesignMap3.tmx#TowerDefenseMap": {
+            "scaleInDock": 1
+        },
+        "House 1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "House 3.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "House 4.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tent 1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tent 2.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tent 3.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tent 4.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "TowerDefenseMap.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "assets/2.tsx": {
+            "scaleInDock": 1
+        },
+        "assets/Box 1.tsx": {
+            "scaleInDock": 1
+        },
+        "assets/Box 3.tsx": {
+            "scaleInDock": 1
+        },
+        "assets/Decor 1.tsx": {
+            "scaleInDock": 1
+        },
+        "assets/Decor 10.tsx": {
+            "scaleInDock": 1
+        },
+        "assets/Decor 4.tsx": {
+            "scaleInDock": 1
+        },
+        "assets/Decor 5.tsx": {
+            "scaleInDock": 1
+        },
+        "assets/Decor 6.tsx": {
+            "scaleInDock": 1
+        },
+        "assets/DesignMap2.tmx": {
+            "scale": 0.7847826086956522,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 639.6675900277008,
+                "y": 368.2548476454294
+            }
+        },
+        "assets/DesignMap2.tmx#TowerDefenseMap": {
+            "scaleInDock": 1
+        },
+        "assets/House 4.tsx": {
+            "scaleInDock": 1
+        },
+        "assets/Tent 1.tsx": {
+            "scaleInDock": 1
+        },
+        "assets/Tent 2.tsx": {
+            "scaleInDock": 1
+        },
+        "assets/Tent 3.tsx": {
+            "scaleInDock": 1
+        },
+        "assets/Tent 4.tsx": {
+            "scaleInDock": 1
+        }
+    },
+    "last.exportedFilePath": "C:/TowerDefense",
+    "last.imagePath": "C:/Users/dange/Downloads/craftpix-net-504452-free-village-pixel-tileset-for-top-down-defense (1)/2 Objects/7 House",
+    "map.height": 23,
+    "map.lastUsedExportFilter": "All Files (*)",
+    "map.lastUsedFormat": "tmx",
+    "map.width": 40,
+    "openFiles": [
+        "TowerDefenseMap.tsx",
+        "DesignMap.tmx",
+        "House 3.tsx",
+        "House 4.tsx",
+        "Tent 1.tsx",
+        "Tent 3.tsx",
+        "Tent 2.tsx",
+        "Tent 4.tsx",
+        "Box 1.tsx",
+        "DesignMap2.tmx",
+        "Decor 6.tsx",
+        "DesignMap3.tmx",
+        "House 1.tsx"
+    ],
+    "project": "untitled.tiled-project",
+    "recentFiles": [
+        "TowerDefenseMap.tsx",
+        "DesignMap.tmx",
+        "House 3.tsx",
+        "House 4.tsx",
+        "Tent 1.tsx",
+        "Tent 3.tsx",
+        "Tent 2.tsx",
+        "Tent 4.tsx",
+        "Box 1.tsx",
+        "DesignMap2.tmx",
+        "Decor 6.tsx",
+        "House 1.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 135,
+        "width": 156
+    }
+}
